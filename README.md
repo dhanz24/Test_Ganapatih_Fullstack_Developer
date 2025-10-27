@@ -1,7 +1,3 @@
-Siap 💪 berikut README yang sudah disesuaikan dengan struktur dan konteks project kamu (`backend_go`, `frontend_next`, `db`, `docker-compose.yml`) — format dan gaya sama seperti contoh yang kamu kasih:
-
----
-
 # 📌 Newsfeed App
 
 Aplikasi **Newsfeed** sederhana untuk simulasi sosial media mini:
@@ -72,7 +68,7 @@ NEXT_PUBLIC_API_URL=http://localhost:8080/api
 ### 1️⃣ Clone & Setup Dependency Go
 
 ```bash
-git clone <url-repo>
+git clone [<url-repo>](https://github.com/dhanz24/Test_Ganapatih_Fullstack_Developer.git)
 cd Test_Ganapatih_Fullstack_Developer
 
 cd backend_go
